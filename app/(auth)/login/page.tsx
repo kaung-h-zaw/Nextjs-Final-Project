@@ -9,7 +9,7 @@ function page() {
       <div className="w-2/4 p-10 bg-primary h-screen flex items-center justify-center">
         <div className="space-y-10">
           <div className="flex items-center space-x-4">
-            <Image src={logo} alt="logo" width={100} height={100} />
+            <Image src={logo} alt="logo" width={100} height={100} priority />
             <h1 className="text-5xl font-semibold">
               Creative <span className="text-main">Coder</span> Form
             </h1>

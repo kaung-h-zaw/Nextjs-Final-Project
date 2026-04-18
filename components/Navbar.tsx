@@ -11,6 +11,7 @@ function Navbar() {
           src={logo}
           width={60}
           height={60}
+          priority
           alt="logo"
           className="rounded-full aspect-square object-cover"
         />
