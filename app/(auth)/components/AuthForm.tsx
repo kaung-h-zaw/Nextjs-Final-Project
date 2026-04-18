@@ -1,21 +1,41 @@
+"use client";
 import Button from "@/components/Button";
 import google from "@/public/google.webp";
 import github from "@/public/github.png";
-import { signIn } from "@/auth";
+import { Bounce, toast } from "react-toastify";
+import { signIn } from "next-auth/react";
 
 function AuthForm() {
+  let oauthSignIn = async () => {
+    try {
+      await signIn("github", {
+        redirectTo: "/",
+      });
+    } catch (e) {
+      if (e instanceof Error) {
+        toast.error(e.message, {
+          position: "bottom-right",
+          autoClose: 5000,
+          hideProgressBar: false,
+          closeOnClick: false,
+          pauseOnHover: true,
+          draggable: true,
+          progress: undefined,
+          theme: "colored",
+          transition: Bounce,
+        });
+      }
+    }
+  };
   return (
     <div className="flex space-x-3">
-      <Button icon={google} children="Login with Google" type="outline" />
-      <form
-        className="w-full"
-        action={async () => {
-          "use server";
-          await signIn("github");
-        }}
-      >
-        <Button icon={github} children="Login with Github" type="outline" />
-      </form>
+      <Button icon={google} children="Login with Google" variant="outline" />
+      <Button
+        icon={github}
+        children="Login with Github"
+        variant="outline"
+        onClick={oauthSignIn}
+      />
     </div>
   );
 }

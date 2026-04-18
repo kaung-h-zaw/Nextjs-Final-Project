@@ -20,7 +20,7 @@ function page() {
             fugiat eum perspiciatis eaque pariatur maxime blanditiis, porro
             labore. Pariatur, iste!
           </p>
-          <Button children="Login account" type="outline" />
+          <Button children="Login account" variant="outline" />
         </div>
       </div>
       <div className="w-2/4 h-screen flex justify-center items-center">

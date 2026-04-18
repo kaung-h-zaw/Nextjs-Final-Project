@@ -9,7 +9,7 @@ function page() {
       <div className="w-2/4 p-10 bg-primary h-screen flex items-center justify-center">
         <div className="space-y-10">
           <div className="flex items-center space-x-4">
-            <Image src={logo} alt="logo" width={100} height={100} priority />
+            <Image src={logo} alt="logo" width={100} height={100} />
             <h1 className="text-5xl font-semibold">
               Creative <span className="text-main">Coder</span> Form
             </h1>
@@ -20,7 +20,7 @@ function page() {
             fugiat eum perspiciatis eaque pariatur maxime blanditiis, porro
             labore. Pariatur, iste!
           </p>
-          <Button children="Create a new account" type="outline" />
+          <Button children="Create a new account" variant="outline" />
         </div>
       </div>
       <div className="w-2/4 h-screen flex justify-center items-center">
