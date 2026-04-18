@@ -6,9 +6,9 @@ import { Bounce, toast } from "react-toastify";
 import { signIn } from "next-auth/react";
 
 function AuthForm() {
-  let oauthSignIn = async () => {
+  let oauthSignIn = async (type: "google" | "github") => {
     try {
-      await signIn("github", {
+      await signIn(type, {
         redirectTo: "/",
       });
     } catch (e) {
@@ -29,12 +29,17 @@ function AuthForm() {
   };
   return (
     <div className="flex space-x-3">
-      <Button icon={google} children="Login with Google" variant="outline" />
+      <Button
+        icon={google}
+        children="Login with Google"
+        variant="outline"
+        onClick={() => oauthSignIn("google")}
+      />
       <Button
         icon={github}
         children="Login with Github"
         variant="outline"
-        onClick={oauthSignIn}
+        onClick={() => oauthSignIn("github")}
       />
     </div>
   );
