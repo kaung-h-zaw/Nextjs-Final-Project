@@ -1,8 +1,7 @@
 import Image from "next/image";
 import logo from "@/public/logo.jpg";
 import Input from "@/components/Input";
-import google from "@/public/google.webp";
-import github from "@/public/github.png";
+import AuthForm from "../components/AuthForm";
 import Button from "@/components/Button";
 function page() {
   return (
@@ -38,10 +37,7 @@ function page() {
           <div>
             <Button children="Login" />
           </div>
-          <div className="flex space-x-3">
-            <Button icon={google} children="Login with Google" type="outline" />
-            <Button icon={github} children="Login with Github" type="outline" />
-          </div>
+          <AuthForm />
         </div>
       </div>
     </div>
