@@ -1,3 +1,4 @@
+import ROUTES from "@/routes";
 import Link from "next/link";
 import { FaHome } from "react-icons/fa";
 import { IoLogOut } from "react-icons/io5";
@@ -8,7 +9,7 @@ function LeftSidebar() {
       <ul className="space-y-6">
         <li className="bg-main py-3 px-3 rounded-xl">
           <Link
-            href="/"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <FaHome />
@@ -17,7 +18,7 @@ function LeftSidebar() {
         </li>
         <li className="bg-primary py-3 px-3 rounded-xl">
           <Link
-            href="/"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <FaHome />
@@ -26,7 +27,7 @@ function LeftSidebar() {
         </li>
         <li className="bg-primary py-3 px-3 rounded-xl">
           <Link
-            href="/questions"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <FaHome />
@@ -35,7 +36,7 @@ function LeftSidebar() {
         </li>
         <li className="bg-primary py-3 px-3 rounded-xl">
           <Link
-            href="/"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <FaHome />
@@ -44,7 +45,7 @@ function LeftSidebar() {
         </li>
         <li className="bg-primary py-3 px-3 rounded-xl">
           <Link
-            href="/"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <FaHome />
@@ -53,7 +54,7 @@ function LeftSidebar() {
         </li>
         <li className="bg-red-500 py-3 px-3 rounded-xl">
           <Link
-            href="/"
+            href={ROUTES.QUESTIONS}
             className="text-[16px] font-bold flex items-center space-x-4"
           >
             <IoLogOut />
