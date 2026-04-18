@@ -3,6 +3,7 @@ import logo from "@/public/logo.jpg";
 import Input from "@/components/Input";
 import google from "@/public/google.webp";
 import github from "@/public/github.png";
+import Button from "@/components/Button";
 function page() {
   return (
     <div className="flex">
@@ -20,9 +21,7 @@ function page() {
             fugiat eum perspiciatis eaque pariatur maxime blanditiis, porro
             labore. Pariatur, iste!
           </p>
-          <button className="px-4 py-2 rounded-lg border-2 border-main w-full">
-            Create a new account
-          </button>
+          <Button children="Create a new account" type="outline" />
         </div>
       </div>
       <div className="w-2/4 h-screen flex justify-center items-center">
@@ -30,26 +29,18 @@ function page() {
           <h3 className="text-xl font-semibold">
             Sign in to Creative <span className="text-main">Coder</span> Forum
           </h3>
-          <div className="space-y-3">
+          <div>
             <Input label="Email Address" />
           </div>
-          <div className="space-y-3">
+          <div>
             <Input label="Password" />
           </div>
           <div>
-            <button className="bg-main py-2 px-4 w-full rounded-lg">
-              Login
-            </button>
+            <Button children="Login" />
           </div>
           <div className="flex space-x-3">
-            <button className="flex space-x-3 items-center border-2 border-main rounded-lg px-4 py-2 w-full">
-              <Image src={google} alt="google icon" width={30} height={30} />
-              <span className="ml-2">Login with Google</span>
-            </button>
-            <button className="flex space-x-3 items-center border-2 border-main rounded-lg px-4 py-2 w-full">
-              <Image src={github} alt="github icon" width={30} height={30} />
-              <span className="ml-2">Login with Github</span>
-            </button>
+            <Button icon={google} children="Login with Google" type="outline" />
+            <Button icon={github} children="Login with Github" type="outline" />
           </div>
         </div>
       </div>

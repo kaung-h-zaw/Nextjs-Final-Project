@@ -8,7 +8,7 @@ function Input({
   label?: string;
 }) {
   return (
-    <>
+    <div className="space-y-3">
       {label && (
         <label htmlFor=" " className="block">
           {label}
@@ -19,7 +19,7 @@ function Input({
         className="bg-primary px-4 py-2 w-full rounded-md"
         placeholder={placeholder}
       />
-    </>
+    </div>
   );
 }
 
