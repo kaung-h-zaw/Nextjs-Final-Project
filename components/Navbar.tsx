@@ -1,6 +1,7 @@
 import Image from "next/image";
 import logo from "../public/logo.jpg";
 import profile from "../public/profile.jpg";
+import Input from "./Input";
 
 function Navbar() {
   return (
@@ -17,12 +18,8 @@ function Navbar() {
           Creative <span className="text-main">Coder</span>
         </h1>
       </div>
-      <div>
-        <input
-          type="text"
-          className="bg-primary px-4 py-2 w-[600px] rounded-md"
-          placeholder="search anything globally"
-        />
+      <div className="w-[600px]">
+        <Input placeholder={"search anything globally"} />
       </div>
       <div>
         <Image
